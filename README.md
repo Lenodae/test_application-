@@ -2,6 +2,12 @@
 
 留白是一款 Mac 桌面悬浮计时器。写下当前任务，打开计时开关，用圆环查看今天还剩多少专注时间。任务和计时记录保存在本机。
 
+## 给今天留点空
+
+![留白 30 秒宣传片静音预览：选定今天的专注时间，开始计时，给生活留点空。](liubai-promo-preview.webp)
+
+[下载有声宣传片（MP4，30 秒）](https://raw.githubusercontent.com/Lenodae/test_application-/main/liubai-promo.mp4)
+
 [下载 macOS 测试版（ZIP）](https://raw.githubusercontent.com/Lenodae/test_application-/main/liubai-test-v1.0-macos-arm64.zip) · [阅读 1.51 图文手册（PDF）](readme.pdf) · [文件校验值](SHA256SUMS)
 
 本次公开测试包使用留白 **1.51（构建 10051）**，更新于 2026 年 12 月 6 日。适用于 Apple 芯片 Mac，系统要求 macOS 14 或更高版本。测试构建使用本机签名，尚未经过 Apple 公证。

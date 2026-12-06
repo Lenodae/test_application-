@@ -2,16 +2,14 @@
 
 留白是一款 Mac 桌面悬浮计时器。写下当前任务，打开计时开关，用圆环查看今天还剩多少专注时间。任务和计时记录保存在本机。
 
-[下载 macOS 测试版（ZIP）](https://raw.githubusercontent.com/Lenodae/test_application-/main/liubai-test-v1.0-macos-arm64.zip) · [文件校验值](SHA256SUMS)
+[下载 macOS 测试版（ZIP）](https://raw.githubusercontent.com/Lenodae/test_application-/main/liubai-test-v1.0-macos-arm64.zip) · [阅读 1.51 图文手册（PDF）](readme.pdf) · [文件校验值](SHA256SUMS)
 
 本次公开测试包使用留白 **1.51（构建 10051）**，更新于 2026 年 12 月 6 日。适用于 Apple 芯片 Mac，系统要求 macOS 14 或更高版本。测试构建使用本机签名，尚未经过 Apple 公证。
 
 ## 开始使用
 
-解压后，将「留白.app」移入「应用程序」并打开。在暂停时输入任务，点击时间下方的开关开始或暂停计时。包内另附「留白自检.app」，可用于检查应用。
+解压后，将「留白.app」移入「应用程序」并打开。在暂停时输入任务，点击时间下方的开关开始或暂停计时。包内的 readme.pdf 是本版六页图文手册。「留白自检.app」可用于检查应用。
 
 每天的专注预算默认在本地时间 07:00 刷新，可在「设置 → 每日刷新」里更改。点击任务下方的灰框可以查看记录和时间分布，点击右侧「+」可以补记已完成的专注时段。
 
 ![每日刷新设置，默认时间为早上七点](preview.png)
-
-[早期图文手册（对应应用 1.13）](readme.pdf) 保留供查阅。当前版本的操作和默认设置以本文及应用界面为准。

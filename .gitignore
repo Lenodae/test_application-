@@ -1,0 +1,17 @@
+**/.DS_Store
+**/.build/
+**/dist/
+**/node_modules/
+**/__pycache__/
+*.pyc
+*.app/
+.env
+.env.*
+state.json
+health-*.json
+*.log
+留白自检报告*
+/releases/
+/output/
+/assets/*.icns
+/assets/留白应用图标.png

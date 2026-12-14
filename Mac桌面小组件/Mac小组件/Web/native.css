@@ -1,0 +1,47 @@
+html {
+  color-scheme: light dark;
+  background: transparent;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: transparent;
+  margin: 0;
+  padding: 0;
+  -webkit-user-select: none;
+  user-select: none;
+  overflow-x: hidden;
+}
+
+#attention-timer {
+  background: transparent;
+}
+
+#attention-timer button,
+#attention-timer select {
+  cursor: pointer;
+}
+
+#attention-timer button:disabled {
+  cursor: default;
+}
+
+#attention-timer input,
+#attention-timer textarea {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+#attention-timer .timer-dial,
+#attention-timer .task-panel {
+  cursor: grab;
+}
+
+#attention-timer .task-editor {
+  cursor: text;
+}
+
+#attention-timer .task-editor:read-only {
+  cursor: default;
+}

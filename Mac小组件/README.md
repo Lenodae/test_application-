@@ -1,4 +1,6 @@
-# 留白 Mac 小组件
+# 留白 Mac 小组件 · 安装包
+
+源码和测试已放在 [Mac桌面小组件](../Mac桌面小组件/) 工程中。[直接进入源码目录](../Mac桌面小组件/Mac小组件/)
 
 [下载测试版 V1.0（ZIP）](https://raw.githubusercontent.com/Lenodae/test_application-/main/Mac%E5%B0%8F%E7%BB%84%E4%BB%B6/liubai-test-v1.0-macos-arm64.zip) · [阅读使用手册](../使用手册/readme.pdf)
 
